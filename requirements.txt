@@ -1,0 +1,4 @@
+# Local development only (Databricks already has these on serverless)
+requests>=2.31
+pytest>=8.0
+pyspark>=3.5      # for running unit tests locally; needs Java 17
